@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--brand-teal: #0ea5a4;
+	--brand-pink: #ff7ab6;
+}
+
+.glass {
+	background: rgba(255, 255, 255, 0.7);
+	backdrop-filter: blur(10px);
+}
+
+.shadow-soft {
+	box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
